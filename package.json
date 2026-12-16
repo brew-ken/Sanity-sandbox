@@ -19,6 +19,8 @@
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "sanity": "^7.0.0",
+    "sanity-plugin-studio-banner": "file:.yalc/sanity-plugin-studio-banner",
+    "sanity-plugin-studio-popup": "file:.yalc/sanity-plugin-studio-popup",
     "styled-components": "^6.1.18"
   },
   "devDependencies": {
